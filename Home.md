@@ -1,5 +1,5 @@
 # **GESTIONALE ACCESSI AZIENDALI**
 ---
 
-### Ruoli assunti dai partecipanti del gruppo:
-* **Erba Lorenzo**: 
+### Ruoli e compiti assunti dai partecipanti del gruppo:
+* **Erba Lorenzo**: analista, programmatore, tester, <p> Capo progetto </p>
