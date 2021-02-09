@@ -35,7 +35,7 @@ Il progetto consiste nella realizzazione di un applicativo web per la gestione d
 ---
 
 ## Analisi e progettazione:
---
+
 ### Attività di analisi dei requisiti:
 * Analisi bozze e organizzazione idee preliminari 
 * Sviluppo WBS con MsProject
@@ -44,7 +44,7 @@ Il progetto consiste nella realizzazione di un applicativo web per la gestione d
 * Sviluppo del diagramma delle pagine e delle classi
 * Sviluppo del diagramma Entità-Relazioni
 
---
+---
 
 ### Attività di progettazione del primo prototipo:
 * Sviluppo della prima versione del database
@@ -52,7 +52,7 @@ Il progetto consiste nella realizzazione di un applicativo web per la gestione d
 * Sviluppo back-end personale autorizzato
 * Testing primo prototipo
 
---
+
 
 ### Attività di progettazione del secondo prototipo: 
 * Sviluppo della seconda versione del database
@@ -60,7 +60,7 @@ Il progetto consiste nella realizzazione di un applicativo web per la gestione d
 * Sviluppo back-end cliente
 * Miglioramento interfaccia cliente e personale
 
---
+---
 
 ### Attività di progettazione del terzo prototipo:
 * Sviluppo della terza versione del database
