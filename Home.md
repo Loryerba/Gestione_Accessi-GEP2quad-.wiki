@@ -72,21 +72,21 @@ Il progetto consiste nella realizzazione di un applicativo web per la gestione d
 ---
 
 ## Milestones:
-* Analisi dati e requisiti. Inizio (**Gio 4 Feb 2021**) Fine (Ven 12 Feb 2021)
-* Progettazione primo prototipo. Inizio (**Lun 15 Feb 2021**) Fine (Dom 28 Feb 2021)
-* Progettazione secondo prototipo. Inizio (**Lun 1 Mar 2021**) Fine (Dom 28 Mar 2021)
+* Analisi dati e requisiti. Inizio (**Gio 4 Feb 2021**) Fine (**Ven 12 Feb 2021**)
+* Progettazione primo prototipo. Inizio (**Lun 15 Feb 2021**) Fine (**Dom 28 Feb 2021**)
+* Progettazione secondo prototipo. Inizio (**Lun 1 Mar 2021**) Fine (**Dom 28 Mar 2021**)
 * Progettazione terzo prototipo. Inizio (**Lun 29 Mar 2021**) Fine (**Ven 30 Apr 2021**)
 
 ---
 
 ## Data d'inizio e fine progetto
-*Inizio = > Gio 4 Feb 2021
-*Fine = > Ven 30 Apr 2021
+* Inizio = > Gio 4 Feb 2021
+* Fine = > Ven 30 Apr 2021
 
 ---
 
-##Budget:
-*Per lo sviluppo di questo progetto è prevista la presenza di uno scanner di codice QR. La presenza o meno di tale acquisto verrà concordata col committente in seguito.
+## Budget:
+* Per lo sviluppo di questo progetto è prevista la presenza di uno scanner di codice QR. La presenza o meno di tale acquisto verrà concordata col committente in seguito.
 
 ---
 
