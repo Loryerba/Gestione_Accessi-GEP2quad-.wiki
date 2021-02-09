@@ -80,8 +80,8 @@ Il progetto consiste nella realizzazione di un applicativo web per la gestione d
 ---
 
 ## Data d'inizio e fine progetto
-* Inizio = > Gio 4 Feb 2021
-* Fine = > Ven 30 Apr 2021
+* Inizio = > **Gio 4 Feb 2021**
+* Fine = > **Ven 30 Apr 2021**
 
 ---
 
